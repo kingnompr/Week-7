@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mobil Sport Keren</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <nav class="navbar">
+    <div class="logo">
+      <i class="fas fa-car-side"></i>
+      <span>Mobil Sport</span>
+    </div>
+    <ul class="nav-links">
+      <li><a href="#"><i class="fas fa-home"></i> Home</a></li>
+      <li><a href="#"><i class="fas fa-envelope"></i> Kontak</a></li>
+    </ul>
+  </nav>
+
+  <header>
+    <h1>Daftar Mobil Sport</h1>
+    <p>Pilih mobil impianmu!</p>
+  </header>
+
+  <main class="container">
+    <div class="card">
+      <div class="media" style="background-image: url('lamborghini-aventador-front-angle-low-view-871719.avif');"></div>
+      <div class="content">
+        <h2>Lamborghini Aventador</h2>
+        <p>Supercar dengan performa ekstrem dan desain futuristik.</p>
+        <button onclick="showAlert('Lamborghini Aventador')">Detail</button>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="media" style="background-image: url('61309d7c0bb3e3003191c153.jpeg');"></div>
+      <div class="content">
+        <h2>Ferrari F8 Tributo</h2>
+        <p>Perpaduan sempurna antara kecepatan dan keanggunan.</p>
+        <button onclick="showAlert('Ferrari F8 Tributo')">Detail</button>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="media" style="background-image: url('mclaren-720s-daniel-ricciardo-edition.jpg');"></div>
+      <div class="content">
+        <h2>McLaren 720S</h2>
+        <p>Kombinasi sempurna antara kecepatan dan teknologi modern.</p>
+        <button onclick="showAlert('McLaren 720S')">Detail</button>
+      </div>
+    </div>
+  </main>
+
+  <!-- Contact Modal -->
+  <div id="contactModal" class="modal">
+    <div class="modal-content contact-form">
+      <span class="close-modal" id="closeContact">&times;</span>
+      <h2><i class="fas fa-envelope"></i> Hubungi Kami</h2>
+      <form id="contactForm" onsubmit="submitForm(event)">
+        <div class="form-group">
+          <label for="name"><i class="fas fa-user"></i> Nama</label>
+          <input type="text" id="name" name="name" required placeholder="Masukkan nama Anda">
+        </div>
+        
+        <div class="form-group">
+          <label for="email"><i class="fas fa-at"></i> Email</label>
+          <input type="email" id="email" name="email" required placeholder="Masukkan email Anda">
+        </div>
+        
+        <div class="form-group">
+          <label for="message"><i class="fas fa-comment"></i> Pesan</label>
+          <textarea id="message" name="message" required placeholder="Tulis pesan Anda"></textarea>
+        </div>
+        
+        <button type="submit" class="submit-btn">
+          <i class="fas fa-paper-plane"></i> Kirim Pesan
+        </button>
+      </form>
+    </div>
+  </div>
+
+  <!-- Specs Modal -->
+  <div id="specModal" class="modal">
+    <div class="modal-content">
+      <span class="close-modal">&times;</span>
+      <h2 id="modalTitle"></h2>
+      <div class="specs-grid">
+        <div class="spec-item">
+          <i class="fas fa-tachometer-alt"></i>
+          <h4>Mesin</h4>
+          <p id="modalEngine"></p>
+        </div>
+        <div class="spec-item">
+          <i class="fas fa-bolt"></i>
+          <h4>Tenaga</h4>
+          <p id="modalPower"></p>
+        </div>
+        <div class="spec-item">
+          <i class="fas fa-clock"></i>
+          <h4>0-100 km/jam</h4>
+          <p id="modalAcceleration"></p>
+        </div>
+        <div class="spec-item">
+          <i class="fas fa-flag-checkered"></i>
+          <h4>Kecepatan Maksimal</h4>
+          <p id="modalTopSpeed"></p>
+        </div>
+      </div>
+      <div class="additional-specs">
+        <h4>Fitur Tambahan:</h4>
+        <ul id="modalFeatures"></ul>
+      </div>
+    </div>
+  </div>
+
+  <footer class="footer">
+    <div class="footer-content">
+      <div class="footer-section">
+        <h3>Tentang Kami</h3>
+        <p>Mobil Sport Keren adalah destinasi utama untuk pecinta mobil sport premium dan supercar di Indonesia.</p>
+      </div>
+      
+      <div class="footer-section">
+        <h3>Quick Links</h3>
+        <ul>
+          <li><a href="#"><i class="fas fa-home"></i> Home</a></li>
+          <li><a href="#"><i class="fas fa-car"></i> Koleksi</a></li>
+          <li><a href="#"><i class="fas fa-envelope"></i> Kontak</a></li>
+        </ul>
+      </div>
+      
+      <div class="footer-section">
+        <h3>Kontak</h3>
+        <p><i class="fas fa-phone"></i> +62 123 4567 890</p>
+        <p><i class="fas fa-envelope"></i> info@mobilsportkeren.com</p>
+        <p><i class="fas fa-map-marker-alt"></i> Jakarta, Indonesia</p>
+      </div>
+      
+      <div class="footer-section">
+        <h3>Social Media</h3>
+        <div class="social-links">
+          <a href="#"><i class="fab fa-facebook"></i></a>
+          <a href="#"><i class="fab fa-instagram"></i></a>
+          <a href="#"><i class="fab fa-twitter"></i></a>
+          <a href="#"><i class="fab fa-youtube"></i></a>
+        </div>
+      </div>
+    </div>
+    
+    <div class="footer-bottom">
+      <p>© 2025 Mobil Sport Keren. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
